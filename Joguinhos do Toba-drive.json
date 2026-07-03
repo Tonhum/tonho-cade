@@ -358,6 +358,20 @@
           "added": 1693332983494
         },
         {
+          "props": {
+            "rom": "https://drive.google.com/file/d/105ezc7TAjMtz6OPduzrAiux45nKvpbw9/view?usp=sharing",
+            "port2": 1
+          },
+          "type": "snes",
+          "title": "Copa do Mundo 2026",
+          "description": "It's a whole new ball game... Reallistic prites with 36 teams featuring recognisable celebrity players. Increased CPU intelligence to challenge beginners and experts alike. Choose from 15 formations, 8 strategies, 20 players and 9 adjustable player skills. Four way play possible with adaptor.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-snes-images/master/Named_Titles/resized/International%20Superstar%20Soccer%20Deluxe%20(Europe).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-snes-images/master/Named_Snaps/output/International%20Superstar%20Soccer%20Deluxe%20(Europe).png",
+          "backgroundPixelated": true,
+          "longTitle": "Copa do Mundo 2026",
+          "added": 1783091031548
+        },
+        {
           "title": "Demon's Crest",
           "longTitle": "Demon's Crest",
           "type": "snes",
@@ -4976,19 +4990,6 @@
         },
         {
           "props": {
-            "uid": "906388fd-77a9-45a5-8acf-81e52d888fa5"
-          },
-          "type": "saturn",
-          "title": "Die Hard Arcade",
-          "description": "Known as Dynamite Deka in Japan, Die Hard Arcade is a 3D side-scrolling beat 'em up that serves as a spiritual successor to games like Streets of Rage. Players control John McClane (or Kris Thompsen) as they fight through a skyscraper to rescue the president's daughter. The game is famous for its 'Quick Time Events' during cinematic transitions and its wide variety of improvised weapons, including grandfather clocks and pepper shakers. The Saturn port is a perfect translation of the ST-V arcade original.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-saturn-images/master/Named_Titles/resized/Die%20Hard%20Arcade%20v1.001%20(USA).png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-saturn-images/master/Named_Snaps/output/Die%20Hard%20Arcade%20v1.001%20(USA).png",
-          "backgroundPixelated": true,
-          "longTitle": "Die Hard Arcade",
-          "added": 1775093044259
-        },
-        {
-          "props": {
             "uid": "ca8d87a6-4a7a-478c-b463-b5e4d231c5d2",
             "discs": [
               "https://archive.org/download/SSCHD-Arquivista/Guardian%20Heroes%20%28US%29.chd"
@@ -6554,6 +6555,22 @@
           "backgroundPixelated": true,
           "added": 1693357225478,
           "longTitle": "Castlevania: Symphony of the Night"
+        },
+        {
+          "props": {
+            "discs": [
+              "https://drive.google.com/file/d/1ekLmkqrDK8FOz_xf9gzFvT_YG6Hi9e5T/view?usp=sharing"
+            ],
+            "sbi": [],
+            "uid": "f305e4ed-41e3-44c9-b006-42e8546d0c45"
+          },
+          "type": "psx",
+          "title": "Copa do Mundo 2026",
+          "description": "",
+          "thumbnail": "",
+          "background": "",
+          "longTitle": "Copa do Mundo 2026",
+          "added": 1783091317975
         },
         {
           "props": {
