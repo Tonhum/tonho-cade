@@ -20,7 +20,11 @@
       "https://drive.google.com/file/d/17QLY0laJGBFC9mkxExcv7pG8Y_NvRiUq/view?usp=sharing",
       ""
     ],
-    "ds_nickname": "webRcade"
+    "ds_nickname": "webRcade",
+    "flycast_bios": [
+      "https://drive.google.com/file/d/1Tbw_4wc-FsrhW6X3inP_loT4c6Qz8B_a/view?usp=sharing",
+      "https://drive.google.com/file/d/1m97676mtRon-ghW3lyEdunWwYeDXSrnI/view?usp=sharing"
+    ]
   },
   "categories": [
     {
@@ -5730,6 +5734,120 @@
       "backgroundPixelated": true
     },
     {
+      "title": "Mega 32X",
+      "longTitle": "Mega 32X (1995)",
+      "description": "The 32X is an add-on for the Sega Mega Drive video game console. Codenamed \"Project Mars\", it was designed to expand the power of the Mega Drive and serve as a transitional console into the 32-bit era until the release of the Sega Saturn. The 32X uses its own ROM cartridges and has its own library of games. It was distributed under the name Super 32X in Japan and South Korea, Genesis 32X in North America, Mega 32X in Brazil, and Mega Drive 32X in all other regions.",
+      "items": [
+        {
+          "title": "Amazing Spider-Man, The: Web of Fire",
+          "longTitle": "Amazing Spider-Man, The: Web of Fire",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20(USA).png",
+          "description": "The game features side-scrolling action in which Spider-Man has to take on various enemy types which want to kill him. Besides the usual range of melee kicks and punches, he also sticks to walls and uses special attacks based on his web fluid. Creating spider web \"vines\" are used to swing from building to building; either required to cross gaps or simply to progress faster in the levels. Every use of his fluid decreases a web bar which, just like health, is refilled by picking up items floating in the game world. The first goal of the game is to rescue the superhero Daredevil, who then continues to help Spider-Man out: after activating the associated special attack, Daredevil covers the screen with his attacks.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1RqOuMCphTkcakrbwE0_3GjnvhwCRtMTX&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Blackthorne",
+          "longTitle": "Blackthorne",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Blackthorne%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Blackthorne%20(USA).png",
+          "description": "Through the dark vastness of space, exiled prince Kyle Blackthorne returns to Tuul to avenge his murdered father and restore the shattered Lightstone.  The conqueror Sarlac opposes his vicious troops against the enraged prince.  But the evil lord will soon find out… an army is not enough against a single fierce fighter with a vengeance!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1w_JjtumkP0uWL4MEt7k_y1A45Rn4yf5v&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Knuckles' Chaotix",
+          "longTitle": "Knuckles' Chaotix",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Knuckles'%20Chaotix%20(Japan%2C%20USA)%20(En).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Knuckles'%20Chaotix%20(Japan%2C%20USA)%20(En).png",
+          "description": "A mysterious island rose from the sea shortly after the events of Sonic & Knuckles. Dr. Robotnik discovered the island, and found a mysterious ring inscribed with descriptions of the Chaos Rings, ancient Rings infused with Chaos Emerald energy. In order to find these Rings, Robotnik built his base, the Newtrogic High Zone, on the island. Mighty the Armadillo, Espio the Chameleon, Vector the Crocodile, and Charmy Bee also arrived at the island, and ended up being captured by Robotnik and Metal Sonic, and placed in Robotnik's Combi Catcher machine. Knuckles, curious about the strange island, goes there as well, and manages to rescue Espio. The two then go on to stop Robotnik from getting the Chaos Rings.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1E2wx3-x9pGQQktA9-7SBghcqdu1TiTCM&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Metal Head",
+          "longTitle": "Metal Head",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Metal%20Head%20(Europe)%20(En%2CJa).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Metal%20Head%20(Europe)%20(En%2CJa).png",
+          "description": "It has been five years after the formation of the Worldwide Federation. Although war has been averted, terrorist cells around the world threaten the stability of the federation. To combat this menace, the Federation has created a bi-pedal armored tank known as the Metal Head. You are a Metal Head pilot, and you have to use all the weapons at your disposal to take out the terrorists.\r\n\r\nMetal Head is a bit of a variation on the usual giant robot combat game. The game's mission areas bear more resemblance to a first-person shooter than a simulation. The graphics are all rendered in texture mapped polygons, which is unusual for a 32X game.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=12hdnh817lNvw7Jufe-OdXTxE7RjoZUVu&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "NBA Jam: Tournament Edition",
+          "longTitle": "NBA Jam: Tournament Edition",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/NBA%20Jam%20-%20Tournament%20Edition%20(World).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/NBA%20Jam%20-%20Tournament%20Edition%20(World).png",
+          "description": "BOOMSHAKALAKA!\r\nJam home the #1 arcade phenomenon! From outrageous Tomahawk jams to wild full-court shots, you control the super moves, amazing blocks and awesome slam dunks of the NBA's hottest stars! Ultra-realistic digitized graphics and play-by-play. 4-player adaptable for true arcade competition. NBA JAM puts you on the court and above the rim!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1sfQGxEqY0vmBWzCHfCOTriOPDiv2x829&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Stellar Assault",
+          "longTitle": "Stellar Assault",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Stellar%20Assault%20(USA%2C%20Europe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Stellar%20Assault%20(USA%2C%20Europe).png",
+          "description": "Chaos has broken out on the edge of the Galaxy. A diabolical power has begun construction of a powerful sun laser. You are the Shadow Squadron's newest fighter jock and the fate and hope of the federation rests in your hands. Destroy the Sun Laser or face the FIRE!!!\r\n\r\nEnter the cockpit of your laser-equipped fighter and prepare to be thrust into the 3D world of deep-space battle. Pilot your craft across galaxies, destroying all enemy fleets in your path, or enter 2-player mode as pilot and gunner in pursuit of your ultimate mission.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1dOrWcIf2_GFKG4Wn4uC1bPN3YmoKfe_L&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Tempo",
+          "longTitle": "Tempo",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Tempo%20(Japan%2C%20USA)%20(En).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Tempo%20(Japan%2C%20USA)%20(En).png",
+          "description": "Tempo is a grasshopper who lives on Planet Rythmia, the world of music. Unfortunately, the malevolent King Dirge is trying to steal all the rhythm from the planet. It's unclear as to how a creature with no appreciation for music became King, but it's up to Tempo to stop him!\r\n\r\nTempo's game is a side scrolling platformer with 7 levels. It's a single player game, although you can collect \"dance\" power-ups that allow you to call your friend, a butterfly, to help you defeat your enemies using killer dance moves.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1N6gsO27GHabOrA8h3ZMk5z_3Dj0rut6x&confirm=t"
+          },
+          "added": 1792350452495
+        },
+        {
+          "title": "Virtua Racing Deluxe",
+          "longTitle": "Virtua Racing Deluxe",
+          "type": "32x",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Snaps/output/Virtua%20Racing%20Deluxe%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-32x-images/master/Named_Titles/resized/Virtua%20Racing%20Deluxe%20(USA).png",
+          "description": "Virtua Racing Deluxe is an enhanced arcade-to-console conversion of Sega's 3D racing game. This game is primarily an arcade-style affair; Players compete in a 5 lap race with timed checkpoints. It's also possible to play with 2 players in a split-screen mode.\r\n\r\nThe 32X version of Virtua Racing adds a couple of new features. There are now 3 different types of cars to drive, including a stock car and a prototype racer. Furthermore, there are two all-new tracks.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://drive.google.com/uc?export=download&id=1pErTqsA2k3l4u9qt9Kr6gYu0G2u0tcK1&confirm=t"
+          },
+          "added": 1792350452495
+        }
+      ],
+      "background": "https://i.imgur.com/LVE0GfF.jpeg",
+      "backgroundPixelated": true,
+      "thumbnail": "https://i.imgur.com/9fFC7hI.png"
+    },
+    {
       "title": "Saturn",
       "longTitle": "Sega Saturn (1995)",
       "description": "The Sega Saturn is a home video game console developed by Sega and released on November 22, 1994, in Japan, May 11, 1995, in North America, and July 8, 1995, in Europe. Part of the fifth generation of video game consoles, it is the successor to the successful Genesis. The Saturn has a dual-CPU architecture and eight processors. Its games are in CD-ROM format, including several ports of arcade games and original games. ",
@@ -5916,6 +6034,261 @@
       "thumbnail": "https://i.imgur.com/3RxZBPT.png",
       "backgroundPixelated": true,
       "background": "https://i.imgur.com/kcw1w7J.png"
+    },
+    {
+      "title": "Dreamcast",
+      "items": [
+        {
+          "props": {
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Capcom%20vs.%20SNK%20%28USA%29.chd"
+            ],
+            "uid": "b1d9e3db-226f-4c2e-acee-fe0ca6736eb6"
+          },
+          "type": "dreamcast",
+          "title": "Capcom vs. SNK: Millennium Fight 2000",
+          "description": "Two of the worlds greatest arcade fighter developers, Capcom and SNK, join forces to finally answer the question asked by many for years: Who is the dominant fighter? A range of fighters from both worlds are available to choose from, with two different fighting styles (Capcom and SNK, of course) meaning that players of both worlds can fit into the game easily, while new gamers can try Ryu using the SNK format. Get ready for the Fight of the Millennium!! After many rumors and speculations, it is time for the most anticipated crossover for the arcade fighting games: Capcom vs. SNK! The most iconic characters of the rival companies duke it out in a flashing match to remember! Ryu vs Kyo! Ken vs Terry Bogard! Chun-Li vs Mai Shiranui! M. Bison vs Geese Howard! This version for SEGA Dreamcast can allow you to link to the NeoGeo Pocket version for extra perks and bonuses. Take a stand against the fiercest combatants to open the 21st Century!",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Capcom%20vs.%20SNK_%20Millennium%20Fight%202000.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Capcom%20vs.%20SNK_%20Millennium%20Fight%202000.png",
+          "backgroundPixelated": true,
+          "longTitle": "Capcom vs. SNK: Millennium Fight 2000",
+          "added": 1792350681958
+        },
+        {
+          "props": {
+            "uid": "e350e0c0-bb1c-49fc-bee0-12331cb56ae6",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Capcom%20vs.%20SNK%202%20-%20Millionaire%20Fighting%202001%20%28Japan%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Capcom vs. SNK 2: Millionaire Fighting 2001",
+          "description": "Capcom vs. SNK 2: Mark of the Millennium 2001 is the sequel to the fighting game Capcom vs. SNK. It was originally released on NAOMI hardware in arcades. As in the original, players select a team of fighters from various Capcom and SNK games then fight other teams, winning each battle by defeating all the opponents from the other team. Aspects of the first game were tweaked, including the Ratio system. In contrast to the fixed system of the original, players can now freely select characters and assign each of them a number from one to four (or \"Ratio\") determining their relative strength, adding up to a maximum team ratio of four. Teams can now consist of a maximum of three characters, as opposed to four in the first game. Additional characters were added, including more characters from Capcom and SNK titles outside of the Street Fighter and King of Fighters series. The Groove system from Millennium Fight 2000 has been augmented to include four new systems of play based on various Capcom and SNK fighting games. In addition, the number of buttons has been increased from the Neo Geo standard of four to the six button system first seen in Capcom's Street Fighter. The game was initially ported to the Sega Dreamcast, followed by a version for the PlayStation 2. The GameCube and Xbox received an updated version titled Capcom vs. SNK 2 EO, with the \"EO\" referring to \"Easy Operation\", a game option intended for novices to the game. The PS2 version was later released on PlayStation Network in July 2013.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Capcom%20vs.%20SNK%202_%20Millionaire%20Fighting%202001.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Capcom%20vs.%20SNK%202_%20Millionaire%20Fighting%202001.png",
+          "backgroundPixelated": true,
+          "longTitle": "Capcom vs. SNK 2: Millionaire Fighting 2001",
+          "added": 1792350717193
+        },
+        {
+          "props": {
+            "uid": "7e9e6404-3726-43cb-9f16-2449df1e314d",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Crazy%20Taxi%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Crazy Taxi",
+          "description": "As a fearless cab driver with attitude, your goal is to rack up the mega-bucks before your shift ends. It's a race against the clock as you pick up passengers and white-knuckle it through busy streets and back alleys to their various destinations. To keep that meter collecting cash, you've gotta take the fastest route possible, even if it means bending the traffic laws--just a little. So get a grip on the wheel, sharpen your senses, and don't lose your cool.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Crazy%20Taxi.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Crazy%20Taxi.png",
+          "backgroundPixelated": true,
+          "longTitle": "Crazy Taxi",
+          "added": 1792350770594
+        },
+        {
+          "props": {
+            "uid": "c682f689-e643-4fa4-9491-1b5f37b5f246",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Crazy%20Taxi%202%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Crazy Taxi 2",
+          "description": "Much like the original, the core gameplay in Crazy Taxi 2 centers around picking people up at destinations which are highlighted with colored rings, and dropping them off at stated destinations. Crazy Taxi 2 added multiple pickups, which enabled the player to carry multiple passengers, (previously it was restricted to one passenger per journey). The game also saw the introduction of the \"Crazy Hop\" feature, which allows the player to jump over certain surfaces to save time, as they taxi passengers around the locations. By performing moves such as the \"Crazy Hop\" and the \"Crazy Dash\", the driver accumulates tips from their passengers, which increases the total score. This sequel includes a modified soundtrack with rock bands The Offspring and Methods of Mayhem. The game also has some online modes in the form of a scoreboard, and replay-sharing.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Crazy%20Taxi%202.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Crazy%20Taxi%202.png",
+          "backgroundPixelated": true,
+          "longTitle": "Crazy Taxi 2",
+          "added": 1792350791364
+        },
+        {
+          "props": {
+            "uid": "6efc3282-76d0-4e7c-b83a-9c60afb7bad8",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Daytona%20USA%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Daytona USA",
+          "description": "Just like the arcade version, pick one of three tracks (beginner, advanced, or expert) and either automatic or standard transmission. A pounding music soundtrack kicks in as you are slapped into your car to await the green light. The game offers both a traditional arcade mode with checkpoint time splits and a special PC mode that pits you against the other cars over different race distances. The PC mode also offers more car choices, with a variety of speed, acceleration, and grip characteristics. It even rewards successful players (meaning those finishing first, second, or third in the difficult setting) by offering up to ten more upgraded cars to drive. Once underway, the goal is to work from last to first as smoothly and quickly as possible",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Daytona%20USA.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Daytona%20USA.png",
+          "backgroundPixelated": true,
+          "longTitle": "Daytona USA",
+          "added": 1792350815729
+        },
+        {
+          "props": {
+            "uid": "98d01a2d-be94-460a-894b-ea0908704320",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Dynamite%20Cop%21%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Dynamite Cop!",
+          "description": "Fresh from the arcades, Dynamite Cop is a no-holds-barred, fast-action fighting game that will keep you entertained from the moment you power up your Dreamcast. The game begins with the kidnapping of the president's daughter on a cruise ship. Your goal is to rescue her from a gang of strange-looking thugs by kicking, punching, and shooting your way through multiple environments of the cruise ship. While single-player action is adequate, this game truly shines during the dual-player mode. With enemies attacking from every possible angle, the onscreen action can be overwhelming at times. Almost anything onscreen can be used as a weapon--and we do mean anything. For example, in one scene the fighting takes place in a public restroom. Let's just say that the urinals on the wall make wonderful weapons. Other innovative weapons include a vacuum cleaner, a couch, and--egad!--even a fish!",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Dynamite%20Cop!.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Dynamite%20Cop!.png",
+          "backgroundPixelated": true,
+          "longTitle": "Dynamite Cop!",
+          "added": 1792350867788
+        },
+        {
+          "props": {
+            "uid": "03863411-f2f2-4e78-b5ff-eb396a16c137",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Jet%20Grind%20Radio%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Jet Grind Radio",
+          "description": "In the 21st century, the Tokyoto city government bans kids from expressing themselves in any way. Only three things keep their spirits alive: Overdriver magnetic-motor skates, graffiti, and a pirate-radio broadcast that's called Jet Grind Radio. Explore and, uh, decorate three fully interactive worlds in which traffic moves at real time and pedestrians wander the streets. Watch out for police who'll want to nab you for breaking the law, and rival crews that want to deface your artwork. The \"Cartoon Dimension\" art style gives the game the appearance of a 2-D comic, but the characters move through it in complete 3-D. Animations run at 30 frames per second. Ten characters are available at the outset, each of which has its own style and abilities.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Jet%20Grind%20Radio.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Jet%20Grind%20Radio.png",
+          "backgroundPixelated": true,
+          "longTitle": "Jet Grind Radio",
+          "added": 1792350909823
+        },
+        {
+          "props": {
+            "uid": "b7a2425d-1074-47bd-94c7-2f3dc0931c4a",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Marvel%20vs.%20Capcom%202%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Marvel vs. Capcom 2",
+          "description": "Marvel vs. Capcom 2: New Age of Heroes is a fighting game, developed and published by Capcom. It is the fourth game in the Marvel vs. Capcom series of fighting games. With the fourth installment of this series, Capcom simplified the player controls to make the gameplay more accessible to the wider audience of casual players. The button configuration was trimmed down to 4 main buttons and 2 assist buttons. The game also features a different air-combo system and 3 on 3 tag, compared to the 2 on 2 tag from previous games in the series.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Marvel%20vs.%20Capcom%202.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Marvel%20vs.%20Capcom%202.png",
+          "backgroundPixelated": true,
+          "longTitle": "Marvel vs. Capcom 2",
+          "added": 1792350958813
+        },
+        {
+          "props": {
+            "uid": "b91479a4-7173-4396-8faa-2b7efb445a4a",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Sega%20Rally%202%20%28USA%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Sega Rally 2: Sega Rally Championship",
+          "description": "Sega Rally 2 is the sequel to Sega's hit arcade game, Sega Rally. This game, like it's predecessor, is based on Rally racing. Rally racing is unique in that races take place on both race tracks and off-road courses. The courses in this game reflect this nicely. Some take place in the desert or forest, others take place in cities. The cars in this game are all actual rally cars, with manufacturers from Europe and Japan both well represented. You do not get to see very many of them at one time, however, since rally races are typically time-based events. In this game, you are not competing directly against the other cars, you simply have to have the best time through the course. So, during any race you will usually see a handful of other cars on the track. Sega Rally 2 contains several modes of play. The first mode is the simple arcade mode of play. Here, you race in 4 courses, one right after another. The second mode is the 10 year championship. In this mode you race on 16 courses, and can make modifications to your car between races. Finally, there is a 2-person split screen mode for head-to-head competition.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Sega%20Rally%202_%20Sega%20Rally%20Championship.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Sega%20Rally%202_%20Sega%20Rally%20Championship.png",
+          "backgroundPixelated": true,
+          "longTitle": "Sega Rally 2: Sega Rally Championship",
+          "added": 1792351000993
+        },
+        {
+          "props": {
+            "uid": "00fee42a-0107-4589-a92b-3acb14a530ba",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20%28USA%29%20%28Disc%201%29.chd",
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20%28USA%29%20%28Disc%202%29.chd",
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20%28USA%29%20%28Disc%203%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Shenmue",
+          "description": "On a November day when the snow turned to rain, Ryo Hazuki arrives home just in time to see his father killed by Lan Di, a man Ryo's father obviously knew very well. Ryo attempts to stop Lan Di, but is effortlessly beaten to within an inch of his life. After recovering from his injuries Ryo sets out to track down his father's murderer, as well as uncover his family's secrets and the mystery of the Phoenix and Dragon mirrors that Lan Di seeks. Project Berkley was the code name for Shenmue that was included as a bonus GD-ROM disc with the Virtua Fighter 3tb game for the Sega Dreamcast. This disc was only made for Japan. The video gave details about the Shenmue game and beta footage of what's to come at the time.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Shenmue.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Shenmue.png",
+          "backgroundPixelated": true,
+          "longTitle": "Shenmue",
+          "added": 1792351119701
+        },
+        {
+          "props": {
+            "uid": "32ee6ce0-d810-455e-a740-8edb4dba9080",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29%20%28Disc%201%29.chd",
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29%20%28Disc%202%29.chd",
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29%20%28Disc%203%29.chd",
+              "https://archive.org/download/sega-dreamcast-redump-collection/Shenmue%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29%20%28Disc%204%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Shenmue II",
+          "description": "\"Across the sea, from a distant land in the East, he shall rise appear\"...the epic adventure of Shenmue is re-borne once again as Ryo Hazuki arrives in Hong Kong on his continued mission to avenge his father's death and discover the truth behind the Phoenix Mirror. In a world almost three times bigger than the original, you will have to interact with many people and gain the knowledge you need through a variety of experiences, but beware who you trust. Full of emotional encounters, Shenmue II is a compelling and majestic production that will engulf your entire existence...",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Shenmue%20II.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Shenmue%20II.png",
+          "backgroundPixelated": true,
+          "longTitle": "Shenmue II",
+          "added": 1792351192725
+        },
+        {
+          "props": {
+            "uid": "b516aa3d-aac2-4ceb-9a0a-b35d257ffe13",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Sonic%20Adventure%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%29%20%28Rev%20A%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Sonic Adventure",
+          "description": "Centuries ago, the planet was bestowed the seven Chaos Emeralds. These emeralds were a source of unlimited power, and consequently it did not take long before wars broke out over who would control the Chaos Emeralds. There was also a Master Emerald, which was the controller of the Chaos Emeralds and could either negate or amplify the Chaos Emerald's power. One of the chao living near the shrine of the Emeralds accidentally made contact with the holy water in the shrine and mutated to become a peaceful creature that could use the power of water called Chaos and became the guardian of the rest of the chaos there. Later on, a tribe of echidnas, led by Pachamac, angered Chaos by attempting to steal the Chaos Emeralds, ruining the sanctuary it was protecting and attempted a mass massacre on the chao living there. They were all but completely destroyed within a single night and Chaos, in his fury, used the negative power of the Chaos Emeralds to transform into Perfect Chaos and slaughtered all the echidnas. Pachamac's daughter, Tikal, had pleaded with Pachamac but he refused to listen to her. Tikal then prayed to the Master Emerald after Perfect Chaos had left to destroy the entire world to seal herself with Chaos inside the Master Emerald.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Sonic%20Adventure.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Sonic%20Adventure.png",
+          "backgroundPixelated": true,
+          "longTitle": "Sonic Adventure",
+          "added": 1792351230474
+        },
+        {
+          "props": {
+            "uid": "d5331814-400c-45a1-8fe3-ae04b3c5b09a",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Sonic%20Adventure%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Sonic Adventure 2",
+          "description": "After discovering the existence of a secret weapon mentioned in the diary of his grandfather, Gerald Robotnik, Dr. Eggman infiltrates a high-security G.U.N. facility in search of it. This \"weapon\", a black hedgehog named Shadow who claims that he is the \"Ultimate Life Form\", offers to help Eggman take over the world, telling him to rendezvous with him at the abandoned Space Colony ARK with more Chaos Emeralds. Shadow proceeds in stealing one of the emeralds, and G.U.N. officials mistake him for Sonic. Sonic is apprehended shortly after he confronts Shadow, who demonstrates to Sonic the Chaos Control technique.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Sonic%20Adventure%202.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Sonic%20Adventure%202.png",
+          "backgroundPixelated": true,
+          "longTitle": "Sonic Adventure 2",
+          "added": 1792351253750
+        },
+        {
+          "props": {
+            "uid": "47997cdd-a533-4493-938b-5a35cb603b6c",
+            "discs": [
+              "https://drive.google.com/file/d/1mzZaFOr3sYJFZHRTjZiuPgK3P7yVXZSK/view?usp=sharing"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Cave Story",
+          "description": "Cave Story is a metroidvania platformer with the amnesiac soldier Quote finding a city of rabbits called Mimigas. The Mimigas are preyed on by an evil doctor, who kidnaps them for his evil experiments. They still remember Arthur, a hero from their past and others are awaiting for the return of Dragons. The soldier soon falls in with Sue, a stranger to the Mimigas, but the only one who seems to know about the Dragon Eggs. Unfortunately the doctor wants her next. The game closely resembles a NES platformer with a distinct 8-bit style and fast gameplay. The main character collects weapons (blade, bubbler, fireball, machine gun, nemesis, (super) missile launcher, polar star, snake, and spur) that can be leveled up three times. There are also health capsules to increase his life bar. There is a variety of jumping puzzles and boss battles to challenge players as they explore the game.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/Cave%20Story.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/Cave%20Story.png",
+          "backgroundPixelated": true,
+          "longTitle": "Cave Story",
+          "added": 1792351344310
+        },
+        {
+          "props": {
+            "uid": "56541187-5c71-4616-999a-b27984327fae",
+            "discs": [
+              "https://archive.org/download/sega-dreamcast-redump-collection/Volgarr%20the%20Viking%20%28USA%2C%20Japan%29%20%28Unl%29%20%28Rev%201%29.chd"
+            ]
+          },
+          "type": "dreamcast",
+          "title": "Völgarr the Viking",
+          "description": "In Völgarr the Viking, the player controls the titular character, who has been charged by Odin with a quest to defeat an evil dragon. Völgarr is armed with a sword, a spear and a wooden shield at the start. Along with hitting enemies at range, the spear can also be used to create temporary platforms. Treasure chests located throughout the level will contain power-ups that will grant Völgarr new abilities and, most importantly, enable him to take more damage. In his initial state, Völgarr can sustain a single unblocked hit at the cost of his shield, and a second hit will force the player to return to the last checkpoint, either the beginning of the level or the midpoint of the level. The player has an unlimited number of chances to complete the main levels. Enemies drop coins and jewels when defeated, which the player can collect. If Völgarr is defeated, he will lose a portion of those coins. Only coins in hand when Völgarr completes a level are kept permanently. Levels can be replayed for additional coins and for faster completion times. By completing a level without losing a life, the player can obtain special key items that unlock additional bonus levels, which ultimately lead to the game's best-possible ending",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Titles/resized/V%C3%B6lgarr%20the%20Viking.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-dreamcast-images/master/Named_Snaps/output/V%C3%B6lgarr%20the%20Viking.png",
+          "backgroundPixelated": true,
+          "longTitle": "Völgarr the Viking",
+          "added": 1792351384261
+        }
+      ],
+      "longTitle": "Sega Dreamcast (1999)",
+      "description": "The Dreamcast is the final home video game console manufactured by Sega. It was released in Japan on November 27, 1998, and worldwide in late 1999. It succeeded the Sega Saturn and was the first sixth-generation console, preceding Sony's PlayStation 2, Nintendo's GameCube, and Microsoft's Xbox.",
+      "thumbnail": "https://i.imgur.com/xcLdUxz.png",
+      "backgroundPixelated": true,
+      "background": "https://i.imgur.com/8Qu3nZ7.jpeg"
     },
     {
       "title": "Arcade",
@@ -8561,6 +8934,305 @@
       "description": "The PlayStation (abbreviated as PS, commonly known as the PS1/PS one or its codename PSX) is a home video game console developed and marketed by Sony Computer Entertainment. It was released in Japan on 3 December 1994, in North America on 9 September 1995, in Europe on 29 September 1995, and in Australia on 15 November 1995. As a fifth-generation console, the PlayStation primarily competed with the Nintendo 64 and the Sega Saturn.",
       "thumbnail": "https://i.imgur.com/Hful07Z.png",
       "background": "https://i.imgur.com/3SzM50D.png"
+    },
+    {
+      "title": "PSP",
+      "longTitle": "PlayStation Portable (2005)",
+      "defaultType": "psp",
+      "items": [
+        {
+          "props": {
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Assassin%27s%20Creed%20-%20Bloodlines%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+            ],
+            "uid": "db6221ed-5129-457b-a97b-d39373256968"
+          },
+          "type": "psp",
+          "title": "Assassin's Creed: Bloodlines",
+          "description": "Assassin's Creed: Bloodlines is a PSP-exclusive game that continues the story of the first Assassin's Creed game and also builds up to its sequel Assassin's Creed II. Unlike the Assassin's Creed: Altaïr's Chronicles spin-off for mobile and portable devices, it offers the open world and nonlinear gameplay of the original game. The game is set one month after the events of the first game and takes place in the two cities Limassol and Kyrenia on the island of Cyprus. The Templars have moved there and Altaïr has followed them to find out what their plans are and to take all of them out if there is an opportunity. The main villain is Armand Bouchart, grand master of the Templars, who is hunting the apple of Eden, which will allow him to control the minds of anyone he chooses. Gameplay runs on similar vein to the original Assasin's Creed. Altaïr has the ability move freely through each of the cities in the familiar parkour style based on stealth and sneaking up on targets. Players can also opt to have Altaïr simply fight his way in at street level and go in through the front door. Altaïr's arsenal consists of his fists for melee (usually non-lethal) combat, his signature sleeve sword and a longsword. Bloodlines also features PS3 connectivity via USB, which allows you to unlock six new weapons in Assasin's Creed II when your PSP is hooked up to your PS3. These can also be used in the PSP version. In addition to this, any Templar coins you find in Bloodlines are carried over to Assassin's Creed II, and codex pages will give you a health boost.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Assassin's%20Creed_%20Bloodlines.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Assassin's%20Creed_%20Bloodlines.png",
+          "backgroundPixelated": true,
+          "longTitle": "Assassin's Creed: Bloodlines",
+          "added": 1792353136353
+        },
+        {
+          "props": {
+            "uid": "c1bbe9a7-497d-42d0-9deb-0957e63e9dc7",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Crash%20Tag%20Team%20Racing%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Crash Tag Team Racing",
+          "description": "When Ebeneezer von Clutch, the owner of the famed racetrack amusement park MotorWorld, has the Black Power Gem that maintains his life force stolen, he charges Crash and friends (and foes) to recover the gem and catch the culprit. Similar to previous racing games in the Crash Bandicoot series, players are able to choose from a variety of characters from the series, including both notable allies and enemies, along with several notable new characters. In addition, Crash Tag Team Racing introduces the ability to 'clash' with another racer, allowing the two to create a hybrid vehicle to cooperatively destroy their opponents.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Crash%20Tag%20Team%20Racing.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Crash%20Tag%20Team%20Racing.png",
+          "backgroundPixelated": true,
+          "longTitle": "Crash Tag Team Racing",
+          "added": 1792354381979
+        },
+        {
+          "props": {
+            "uid": "cb289e26-7ce1-4c27-a87b-bb248fd7c95e",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Dragon%20Ball%20Z%20-%20Shin%20Budokai%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Dragon Ball Z: Shin Budokai",
+          "description": "The game's story mode is based on the events of the movie Dragon Ball Z: Fusion Reborn. The choices the player makes in the story determine how the story evolves. Another mode is the Arcade mode, a single-player mode that lets you brawl against the CPU in order to fight and gain the Dragon Balls. Next is the Z trial mode, which consists of two different types of play: survival, where you fight against CPU-controlled opponents for as long as you can, and time attack, where you see how fast you can make it through a predetermined set of opponents. Finally, there’s the Profile Card mode in which the players will have their in-game character profile cards that lists their name and power level. The player can design their own card and customize them with the items from the game's item store.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Dragon%20Ball%20Z_%20Shin%20Budokai.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Dragon%20Ball%20Z_%20Shin%20Budokai.png",
+          "backgroundPixelated": true,
+          "longTitle": "Dragon Ball Z: Shin Budokai",
+          "added": 1792354420323
+        },
+        {
+          "props": {
+            "uid": "c2744fa6-9f8e-4082-96cb-256d8ec2fc71",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Dragon%20Ball%20Z%20-%20Shin%20Budokai%20-%20Another%20Road%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Dragon Ball Z: Shin Budokai - Another Road",
+          "description": "The plot of this game is a brand new story revolving around Majin Buu being released in Future Trunks' Alternate Timeline. Like most of the Dragon Ball movies, Another Road is considered a side story to the Dragon Ball series. Gameplay is very similar to \"Dragon Ball Z: Shin Budokai\", the game's predecessor. The controls remain the same, but there are some additional functions that can be used during gameplay. The story mode gameplay features something similar to what was in \"Dragon Ball Z: Budokai 3\" and \"Dragon Ball Z: Budokai Tenkaichi 2\".",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Dragon%20Ball%20Z_%20Shin%20Budokai_%20Another%20Road.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Dragon%20Ball%20Z_%20Shin%20Budokai_%20Another%20Road.png",
+          "backgroundPixelated": true,
+          "longTitle": "Dragon Ball Z: Shin Budokai - Another Road",
+          "added": 1792354451416
+        },
+        {
+          "props": {
+            "uid": "3a4b815b-bde8-4ca2-8866-743c027ff34b",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/FIFA%2014%20%28Portugal%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "FIFA 14",
+          "description": "Fuelled by EA SPORTS IGNITE, FIFA 14 will feel alive with players who think, move, and behave like world-class footballers, and dynamic stadiums that come to life. Players have four times the decision making ability and feel alive with human-like reactions, anticipation, and instincts. With 10 times more animation depth and detail than previous consoles, FIFA 14 delivers the dynamic movements and biomechanics of the worlds best footballers. Players are agile and athletic as they plant, pivot and cut, and explode out of each step. The increased fidelity has a game-changing effect on gameplay. Plus, the artistry and athleticism of footballers will come to life with the addition of hundreds of new types of skills and hundreds of new behaviors. And for the first time ever, fans will feel the electricity of a living stadium as the emotions of new 3D crowds rise and fall around the stories on the pitch.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/FIFA%20Soccer%2014.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/FIFA%20Soccer%2014.png",
+          "backgroundPixelated": true,
+          "longTitle": "FIFA Soccer 14",
+          "added": 1792354519083
+        },
+        {
+          "props": {
+            "uid": "c4218547-8ab7-4a95-803a-579419e39358",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/FIFA%20Street%202%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "FIFA Street 2",
+          "description": "Take your skills out of the stadium and into the street in EA's second installment of the FIFA Street franchise. FIFA Street 2 includes a new trick stick control mechanic, improved tricks, and a skill-testing juggle mechanic. You can dupe your opponent, juggle the ball on your knees and shoulders, and there are various new combos to show off. Pick from 20 teams from around the globe and watch over 300 of your favorite football stars duel it out in 4-on-4 match-ups. Select from 10 playable venues ranging from London's Westway Leisure Center to the sandy beaches of Brazil. You can do quick matches (Play Now), change the looks and skills of players in the Creation Zone, and design your own venue. The main game modes include Friendly, Rule the Street (the career mode) and Skills Challenge where you can show off your football tricks. The career mode adds new goals in this version, based on acquiring a certain amount of skill points, scoring lots of goals, or scoring only with gamebreakers. You can select a radio station to play during the matches, mixing music with commentary.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/FIFA%20Street%202.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/FIFA%20Street%202.png",
+          "backgroundPixelated": true,
+          "longTitle": "FIFA Street 2",
+          "added": 1792354549591
+        },
+        {
+          "props": {
+            "uid": "00bd891f-f694-4ad3-98a3-fb9a289657c8",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/God%20of%20War%20-%20Chains%20of%20Olympus%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "God of War: Chains of Olympus",
+          "description": "The game is set in Ancient Greece and loosely based on its mythology. The player controls Kratos, a Spartan warrior in the service of the Olympian Gods. Kratos is guided by the goddess Athena, who instructs him to find the Sun God Helios, as the Dream God Morpheus has caused the remaining gods to slumber in Helios' absence. With the power of the sun, Morpheus and Persephone, the Queen of the Underworld, with the aid of the Titan Atlas, intend to destroy the Pillar of the World and in turn Olympus. God of War: Chains of Olympus is chronologically the second chapter in the series, which focuses on vengeance as its central theme. Chains of Olympus is a prequel set ten years before the original God of War. Gameplay is similar to the predecessors but with some minor changes. Kratos goes through levels killing enemies and bosses, solving box-based puzzles and doing quick time events. He also collects red orbs to power up his weapons and abilities, Gorgon eyeballs to increase his health and Phoenix feathers to increase his magic power. The game's controls were adjusted to fit the PSP's reduced amount of buttons. Both the shoulder buttons and the analog stick are now required in order to dodge. The most well-known God of War weapon, the Blades of Chaos, are also present. There are several new weapons and magic spells available, including Sun Shield, Efreet spell and Light of Dawn. The game starts when the Gods send Kratos to the city of Attica to defend it from the invading Persian army. But later when Morpheus strikes, Kratos will need to use all his power to save the world once again.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/God%20of%20War_%20Chains%20of%20Olympus.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/God%20of%20War_%20Chains%20of%20Olympus.png",
+          "backgroundPixelated": true,
+          "longTitle": "God of War: Chains of Olympus",
+          "added": 1792354596829
+        },
+        {
+          "props": {
+            "uid": "a0d0aa9d-f6d7-4383-841b-5f5324871377",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/God%20of%20War%20-%20Ghost%20of%20Sparta%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "God of War: Ghost of Sparta",
+          "description": "Set in the realm of Greek mythology, God of War: Ghost of Sparta is a single-player game that allows players to take on the powerful role of Spartan warrior Kratos. This new adventure picks up after God of War concludes, telling the story of Kratos' ascension to power as the God of War. In his quest to rid himself of the nightmares that haunt him, Kratos must embark on a journey that will reveal the origins of lost worlds, and finally answer long-awaited questions about his dark past. Armed with the deadly chained Blades of Chaos, he will have to overcome armies of mythological monsters, legions of undead soldiers, and amazingly dangerous and brutal landscapes throughout his merciless quest.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/God%20of%20War_%20Ghost%20of%20Sparta.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/God%20of%20War_%20Ghost%20of%20Sparta.png",
+          "backgroundPixelated": true,
+          "longTitle": "God of War: Ghost of Sparta",
+          "added": 1792354612003
+        },
+        {
+          "props": {
+            "uid": "a370c91e-f195-4dc0-9148-ff5363f0a774",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v3.00%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Grand Theft Auto: Liberty City Stories",
+          "description": "There are a million stories in Liberty City. This one changes everything. Once a trusted wise guy in the Leone crime family, Toni Cipriani was forced into hiding after killing a made man. Now he's back and it's time for things to be put right. The streets of Liberty City are in turmoil. Warring mafiosi vie for control as the town begins to self-destruct under waves of political corruption, organized crime, drug trafficking and union strikes. No one can be trusted as Toni tries to clean up the mess of the city's chaotic underworld. Deranged hit men, morally depraved tycoons, cynical politicians and his own mother stand in his way as Toni tries to bring the city under Leone control. Forced to fight for his life in an odyssey that will shake Liberty City to its foundations, Toni must use any means necessary to secure his place in the leadership of the Leone family in a town up for grabs.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Grand%20Theft%20Auto_%20Liberty%20City%20Stories.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Grand%20Theft%20Auto_%20Liberty%20City%20Stories.png",
+          "backgroundPixelated": true,
+          "longTitle": "Grand Theft Auto: Liberty City Stories",
+          "added": 1792354648347
+        },
+        {
+          "props": {
+            "uid": "275a95e7-24b8-4ab9-b8d2-0abb0b4deb23",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Grand Theft Auto: Vice City Stories",
+          "description": "Vice City, 1984. Opportunity abounds in a city emerging from the swamps, its growth fueled by the violent power struggle in a lucrative drug trade. Construction is everywhere as a shining metropolis rises from foundations of crime and betrayal. As a soldier, Vic Vance has always protected his dysfunctional family, his country, and himself. One bad decision later and that job is about to get much harder. Kicked out onto the streets of a city torn between glamor and gluttony, Vic is faced with a stark choice: build an empire or be crushed. GTA: VCS is the PlayStation Portable follow-up to Rockstar's monumental handheld entry in the series, Grand Theft Auto: Liberty City Stories. As in Liberty City Stories, this game ventures back to the location of the second PS2 game.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Grand%20Theft%20Auto_%20Vice%20City%20Stories.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Grand%20Theft%20Auto_%20Vice%20City%20Stories.png",
+          "backgroundPixelated": true,
+          "longTitle": "Grand Theft Auto: Vice City Stories",
+          "added": 1792354672925
+        },
+        {
+          "props": {
+            "uid": "9c55bb57-9207-41ee-91c3-aafd83c15156",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Harvest%20Moon%20-%20Hero%20of%20Leaf%20Valley%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Harvest Moon: Hero of Leaf Valley",
+          "description": "Harvest Moon: Hero of Leaf Valley, like Harvest Moon: Save the Homeland before it, is a little different from the other Harvest Moon games because instead of starting a farm from scratch, you start with a fully functional, albeit deserted and overgrown, farm and have to keep it from being destroyed. It is your grandfather's farm but he has died and your father wants to sell the land to the Funland Corporation. They intend to bulldoze the place and turn it into an amusement park. That's not what Grandpa Gus worked for all his life, so you decide to take over the farm that has fallen into disarray a bit and make it profitable again. You have two years to raise $50,000. The gameplay is very similar to previous titles: grow and sell crops, raise animals, mine ores, befriend the neighbours and perhaps even find a wife.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Harvest%20Moon_%20Hero%20of%20Leaf%20Valley.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Harvest%20Moon_%20Hero%20of%20Leaf%20Valley.png",
+          "backgroundPixelated": true,
+          "longTitle": "Harvest Moon: Hero of Leaf Valley",
+          "added": 1792354704542
+        },
+        {
+          "props": {
+            "uid": "a090c0d7-314d-4ca3-894c-677e1413041e",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Me%20%26%20My%20Katamari%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Me & My Katamari",
+          "description": "Taking a break from celestial construction, the King of All Cosmos takes the royal family on vacation to a tropical island paradise, where they become tasked with the responsibility of creating new katamari islands for homeless animals. An epic undertaking of this time, earthly proportions, the King calls upon his pint-sized son, the Prince, and all of his cousins for help. New features found in Me and My Katamari include: Wireless play for up to four people on the PSP system; A cast of playable characters that includes the Prince and his cousins - a mix of familiar faces and new additions; A host of customization options for player characters, including new masks and headgear, as well as the ability to wear them on the head, face and body; A new island interface that highlights player options and the different stages represented by animals in need of new homes.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Me%20%26%20My%20Katamari.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Me%20%26%20My%20Katamari.png",
+          "backgroundPixelated": true,
+          "longTitle": "Me & My Katamari",
+          "added": 1792354734906
+        },
+        {
+          "props": {
+            "uid": "4450b025-5809-4234-8d6a-060d73a45c0a",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Metal%20Slug%20XX%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Metal Slug XX",
+          "description": "Metal Slug XX is an entry in the long-running series of side-scrolling shooters. It is a revised version of Metal Slug 7. The Peregrine Falcons, Marco, Eri, Clark, Tarma, Fio and Ralf, are once again running-and-gunning in colorfully hand-drawn levels, throwing grenades, driving vehicles and slashing enemies. Metal Slug XX includes various single-player features in the form of a Combat School that lets players return to previously completed missions while executing various objectives; a POW List that shows how many POWs were rescued in each level; and single-player Rankings. Players can also cooperate in Ad-Hoc while gunning down hordes of humorous foes using familiar weapons in seven distinct levels that will see our heroes traverse deserts, mountains, caves and lava pits to finally put an end to their longtime enemy. This revised version includes additional content including co-op multiplayer and downloadable content, as well as the character Leona Heidern.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Metal%20Slug%20XX.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Metal%20Slug%20XX.png",
+          "backgroundPixelated": true,
+          "longTitle": "Metal Slug XX",
+          "added": 1792354762053
+        },
+        {
+          "props": {
+            "uid": "7ea7cd1b-84d0-440c-beef-cd1992cc2991",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Midnight%20Club%203%20-%20DUB%20Edition%20%28USA%29%20%28v2.02%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Midnight Club 3: DUB Edition",
+          "description": "The series that took racing from the tracks to the open urban streets is raising the stakes even higher.  Midnight Club 3: DUB Edition is the definitive portable racing experience for the PSP™ Portable Entertainment System, delivering an unparalleled level of speed, customization and style.  Trick your ride out with the latest customization and upgrades and take on street racing's elite.  Midnight Club 3: DUB Edition puts the fastest ride ever in the palm of your hand.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Midnight%20Club%203_%20DUB%20Edition.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Midnight%20Club%203_%20DUB%20Edition.png",
+          "backgroundPixelated": true,
+          "longTitle": "Midnight Club 3: DUB Edition",
+          "added": 1792354786998
+        },
+        {
+          "props": {
+            "uid": "47ed2578-d0a8-4019-ad48-83c8859448d2",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part2/psp-chd-zstd/Need%20for%20Speed%20-%20Most%20Wanted%20-%205-1-0%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Need for Speed: Most Wanted 5-1-0",
+          "description": "Most Wanted 5-1-0, of which the numerals refer to the police code for street racing, is the second Need for Speed game to be released on the PSP. Just like Need for Speed: Most Wanted, the game is centered around a career mode and Blacklist 15, where you need to work your way up a ranking by beating several racers. There is no storyline however, and the cutscenes have also been removed. Progress is achieved by completing several events (milestones). There are regular races, but also heat challenges where you need to get the cops off your tail, or break through roadblocks. You can try to outrun the cops, but the levels also contain pursuit breakers; special events that can slow down the chase. The PSP version adds new modes such as Tuner Takedown where you race as a cop and take down the street racers with a limited amount of time. Another one is Double Down, where you need to win races with a full heat meter. Unlike the console versions, you cannot roam freely in the city to search events. Instead, you move from event to event straight away. There is a large variety in cars and customization, but with a trimmed-down selection in general. Multiplayer games are available for up to four players, through Wi-Fi Ad Hoc or Infrastructure.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Need%20for%20Speed_%20Most%20Wanted%205-1-0.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Need%20for%20Speed_%20Most%20Wanted%205-1-0.png",
+          "backgroundPixelated": true,
+          "longTitle": "Need for Speed: Most Wanted 5-1-0",
+          "added": 1792354856224
+        },
+        {
+          "props": {
+            "uid": "f4a848a2-bcf1-4480-95c5-257b59dedafd",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part2/psp-chd-zstd/Need%20for%20Speed%20-%20Underground%20Rivals%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Need for Speed: Underground Rivals",
+          "description": "The night racing scene makes its way onto the PSP with Rivals. This version has been \"tuned\" to better display the racing graphics and animations on the smaller screen. There are 24 licensed cars, 10 of which are muscle cars. The 8 games modes include: Drift Attack, Nitrous Run, Drag Race, Car Spec, Lap Knockout, Circuit, and a new one for the PSP - Rally Relay. The 10 racing circuits feature track layouts exclusive to this version. You can tune and customize your cars like the other games in the Underground Series and you can have a Pocket Garage to show them off. If you decide to go head-to-head via Wi-Fi, watchout 'cause you opponent could own your car if they win. Get up to 4 people to play together via Wi-Fi as well. What would Underground be without the great music tracks? Rivals is no exception, it has 38 tracks already seen, but it also has 6 new songs with the music videos to them.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Need%20for%20Speed_%20Underground%20Rivals.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Need%20for%20Speed_%20Underground%20Rivals.png",
+          "backgroundPixelated": true,
+          "longTitle": "Need for Speed: Underground Rivals",
+          "added": 1792354883028
+        },
+        {
+          "props": {
+            "uid": "2c945df6-b406-418f-9a51-9f55cfccf23b",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part2/psp-chd-zstd/Sid%20Meier%27s%20Pirates%21%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Sid Meier's Pirates!",
+          "description": "In Sid Meier's Pirates!, a strategy/adventure game, players take the role of a Pirate Captain in the 17th century Caribbean - amassing fortune and fame in an attempt to seize a rightful place as one of the most revered and feared pirates in history. Players test their skills as a sea captain exploring the high seas and dueling in land and sea battles in a richly detailed 3D world. Additional features for the PSP system include wireless Ad-Hoc multiplayer for up to four players, widescreen graphics, new treasure hunts and more.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Sid%20Meier's%20Pirates!.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Sid%20Meier's%20Pirates!.png",
+          "backgroundPixelated": true,
+          "longTitle": "Sid Meier's Pirates!",
+          "added": 1792354917143
+        },
+        {
+          "props": {
+            "uid": "3e8cca02-0e92-4707-bd99-c9e58c7827fe",
+            "discs": [
+              "https://archive.org/download/psp-chd-zstd-redump-part2/psp-chd-zstd/Worms%20-%20Open%20Warfare%20%28USA%29.chd"
+            ]
+          },
+          "type": "psp",
+          "title": "Worms: Open Warfare",
+          "description": "In Worms: Open Warfare, the player takes control of an army of worms. The goal of the game is to defeat the opposing army through reducing the health points of enemy worms using various types of weaponry while avoiding friendly fire and other obstacles. The weapons and gadgets you use in battle include grenades, homing missiles, bazookas, cluster bombs, banana bombs (a Worms staple), dynamite, air strikes, shotguns, and many more. You can also choose from a variety of settings to battle in and make your own schemes and teams.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Titles/resized/Worms_%20Open%20Warfare.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psp-images/master/Named_Snaps/output/Worms_%20Open%20Warfare.png",
+          "backgroundPixelated": true,
+          "longTitle": "Worms: Open Warfare",
+          "added": 1792354943897
+        }
+      ],
+      "description": "The PlayStation Portable (PSP) is a handheld game console developed and marketed by Sony Computer Entertainment. It was first released in Japan on December 12, 2004, in North America on March 24, 2005, and in PAL regions on September 1, 2005, and is the first handheld installment in the PlayStation line of consoles. As a seventh generation console, the PSP mainly competed with the Nintendo DS.",
+      "thumbnail": "https://i.imgur.com/ZmwNfhM.png",
+      "backgroundPixelated": true,
+      "background": "https://i.imgur.com/0yvtHFL.jpeg"
     },
     {
       "title": "DOOM",
