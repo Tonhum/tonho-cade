@@ -1,3 +1,5 @@
 #!/bin/bash
 #Batocera-CRT-Script: the installer lives in the repo (scripts/install.sh)
 f=$(mktemp) && curl -fsSL https://raw.githubusercontent.com/ZFEbHVUE/Batocera-CRT-Script/main/scripts/install.sh -o "$f" && bash "$f" "$@"; rc=$?; rm -f "$f"; exit "$rc" #
+
+#Tinyurl: https://tinyurl.com/crt44bat
